@@ -1,56 +1,47 @@
-# JavaScript Shopping Cart System
+# Word Frequency Counter
 
-A simple Shopping Cart System built using JavaScript.
+A simple JavaScript program that counts the frequency of each word in a given sentence.
 
 ## Features
 
-- Add items to cart
-- Increase quantity if item already exists
-- Remove items from cart
-- Calculate total amount
-- Display all cart items
-
-## Concepts Used
-
-- Arrays
-- Objects
-- Functions
-- Default Parameters
-- find()
-- filter()
-- reduce()
-- forEach()
-- Template Literals
+- Converts text to lowercase
+- Splits the sentence into words
+- Counts the frequency of each word
+- Returns the result as an object
 
 ## Example
 
-```javascript
-addItem("Pen", 40, 3);
-addItem("Notebook", 50, 2);
-addItem("Notebook", 50);
+### Input
 
-show();
-
-removeItem("Pen");
-
-show();
+```text
+the quick brown fox jumps over the lazy dog the fox is quick
 ```
 
 ### Output
 
+```js
+{
+  the: 3,
+  quick: 2,
+  brown: 1,
+  fox: 2,
+  jumps: 1,
+  over: 1,
+  lazy: 1,
+  dog: 1,
+  is: 1
+}
 ```
-Name : Pen * 3 120
-Name : Notebook * 3 150
-Total amount = 270
 
----------
+## Concepts Used
 
-Name : Notebook * 3 150
-Total amount = 150
-```
+- JavaScript Objects
+- Arrays
+- `split()`
+- `toLowerCase()`
+- `forEach()`
+- Frequency Counter Logic
 
 ## Author
 
 **Naresh Kumar Jena**
-
-Learning JavaScript and building mini projects.
